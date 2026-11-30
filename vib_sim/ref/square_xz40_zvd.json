@@ -1,0 +1,142 @@
+{
+ "name": "square_xz40_zvd",
+ "side_mm": 40.0,
+ "speed_mm_s": 14.0,
+ "tacc_s": 0.07,
+ "dwell_s": 2.0,
+ "laps": 3,
+ "rate_hz": 100.0,
+ "T_s": 69.31,
+ "shape": "zvd",
+ "shape_f": 7.0,
+ "shape_zeta": 0.1,
+ "shape_cmd_delay_s": 0.1436,
+ "pose_first_deg": [
+  -0.3,
+  121.1,
+  -73.2,
+  1.6,
+  52.0,
+  13.7
+ ],
+ "amp_deg": [
+  0.017,
+  5.869,
+  5.438
+ ],
+ "vmax_dps": [
+  0.02,
+  2.48,
+  4.09
+ ],
+ "amax_dps2": [
+  0.1,
+  17.3,
+  24.8
+ ],
+ "ee_range_mm": {
+  "x": [
+   -20.0,
+   20.0
+  ],
+  "y": [
+   -0.0,
+   0.0
+  ],
+  "z": [
+   -20.0,
+   20.0
+  ]
+ },
+ "excite_dps": {
+  "J2": 0.001,
+  "J3": 0.001
+ },
+ "stops": [
+  {
+   "edge": 1,
+   "dir": "+x",
+   "corner": "P2",
+   "lap": 1,
+   "t_cmd_stop": 8.92
+  },
+  {
+   "edge": 2,
+   "dir": "+z",
+   "corner": "P3",
+   "lap": 1,
+   "t_cmd_stop": 13.85
+  },
+  {
+   "edge": 3,
+   "dir": "-x",
+   "corner": "P4",
+   "lap": 1,
+   "t_cmd_stop": 18.78
+  },
+  {
+   "edge": 4,
+   "dir": "-z",
+   "corner": "P1",
+   "lap": 1,
+   "t_cmd_stop": 23.71
+  },
+  {
+   "edge": 5,
+   "dir": "+x",
+   "corner": "P2",
+   "lap": 2,
+   "t_cmd_stop": 28.64
+  },
+  {
+   "edge": 6,
+   "dir": "+z",
+   "corner": "P3",
+   "lap": 2,
+   "t_cmd_stop": 33.57
+  },
+  {
+   "edge": 7,
+   "dir": "-x",
+   "corner": "P4",
+   "lap": 2,
+   "t_cmd_stop": 38.5
+  },
+  {
+   "edge": 8,
+   "dir": "-z",
+   "corner": "P1",
+   "lap": 2,
+   "t_cmd_stop": 43.43
+  },
+  {
+   "edge": 9,
+   "dir": "+x",
+   "corner": "P2",
+   "lap": 3,
+   "t_cmd_stop": 48.36
+  },
+  {
+   "edge": 10,
+   "dir": "+z",
+   "corner": "P3",
+   "lap": 3,
+   "t_cmd_stop": 53.29
+  },
+  {
+   "edge": 11,
+   "dir": "-x",
+   "corner": "P4",
+   "lap": 3,
+   "t_cmd_stop": 58.22
+  },
+  {
+   "edge": 12,
+   "dir": "-z",
+   "corner": "P1",
+   "lap": 3,
+   "t_cmd_stop": 63.15
+  }
+ ],
+ "note": "t_cmd_stop은 성형 전 명령이 모서리에서 멈춘 시각. 성형한 파일은 shape_cmd_delay_s만큼 늦게 멈춘다. excite_dps는 관절 가속도가 shape_f Hz·shape_zeta 진동자에 남기는 속도 진폭을 모서리마다 명령이 멈춘 50 ms 뒤에 읽은 값의 중앙(파일끼리 가진 크기를 견주는 값, 실측 예측이 아님)."
+}
